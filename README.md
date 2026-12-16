@@ -1,26 +1,22 @@
-<p align="center"><img src="./profile-banner.svg" width="100%" alt="Snigdha Deb — Software engineering, product thinking, and practical AI"></p>
+<p align="center"><img src="./profile-banner.svg" width="100%" alt="Snigdha Deb"></p>
 
-<p align="center"><strong>Former Software Development Engineer at American Chase · Computer Science graduate, VIT Bhopal</strong></p>
+<h1 align="center">Snigdha Deb · Security Operations Portfolio</h1>
 
-<p align="center"><a href="#selected-work">Explore my projects</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/snigdha-deb11/">Connect on LinkedIn</a></p>
+<p align="center"><strong>Entry-level SOC analyst candidate · Former Software Development Engineer at American Chase · VIT Bhopal</strong></p>
 
-## Hi, I’m Snigdha
+<p align="center"><a href="https://snigdhadeb11.github.io/windows-soc-detection-lab/">Open the Windows detection dashboard</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/snigdha-deb11/">LinkedIn</a></p>
 
-I’m a software engineer curious about what happens before and after the code: how teams decide what to build, how a product fits into someone’s day, and how you tell whether a new tool actually helps. I build web prototypes, experiment with AI workflows, and write about technology, products, and what I learn along the way.
+I’m a computer science graduate bringing a software engineering background to security operations. My projects explore how analysts review Windows events, validate alerts, and document decisions when the evidence is incomplete. The labs use synthetic data and include steps to reproduce the results.
 
-## Selected work
+## Security projects
 
-| Project | What you’ll find |
-| :--- | :--- |
-| **[AI Support Evaluation Lab](https://github.com/snigdhadeb11/ai-support-evaluation-lab)** | A Python baseline for routing synthetic support tickets. The demo shows how to measure routing accuracy and decide when to hand a ticket to a person. |
-| **[Mindful Moments](https://github.com/snigdhadeb11/MindfulMoments-Mental-Health-Mood-Tracker)** | A browser-based mood journal with daily check-ins, personal notes, and mood history. |
-| **[ShopHub](https://github.com/snigdhadeb11/ShopHub-website)** | A React and TypeScript e-commerce prototype. The public repo includes the frontend setup and a walkthrough of shopper and admin workflows. |
-| **[Emoji Tetris](https://github.com/snigdhadeb11/Emoji-Tetris-Game)** | A JavaScript browser game exploring keyboard input, game state, and visual feedback. |
+| Project | What to look at |
+| --- | --- |
+| **[Windows SOC Detection Lab](https://github.com/snigdhadeb11/windows-soc-detection-lab)** | Compare benign and mixed Windows event activity. Review three MITRE ATT&CK–mapped rules, then run six checks covering alert thresholds and common exclusions. [Live dashboard](https://snigdhadeb11.github.io/windows-soc-detection-lab/) |
+| **[Email Authentication Triage Lab](https://github.com/snigdhadeb11/email-auth-triage-lab)** | Review synthetic SPF, DKIM, and DMARC verdicts. Decide when to investigate possible spoofing and when to request trusted gateway evidence. [Live lab](https://snigdhadeb11.github.io/email-auth-triage-lab/) |
+| **[Sign-in Triage Lab](https://github.com/snigdhadeb11/signin-triage-lab)** | Compare suspicious sign-ins, normal password resets, and incomplete evidence. Choose whether to escalate, investigate, or close each alert. [Live lab](https://snigdhadeb11.github.io/signin-triage-lab/) |
 
-## What I’m exploring
+## Software and AI projects
 
-- **AI for software teams.** I’ve experimented with using AI to organize QA findings into a shared workflow for reproduction steps, triage, and follow-up.
-- **Technology and business.** I’m interested in how teams turn a user problem into a prototype, and what they learn when people try it.
-- **Engineering fundamentals.** I build with JavaScript, TypeScript, React, and Python, and keep a [Java practice log](https://github.com/snigdhadeb11/Leetcode_Practice) for data structures and algorithms.
-
-If you’re working on an early product, an AI workflow, or a tool that makes a team’s work easier, [I’d like to hear what you’re building](https://www.linkedin.com/in/snigdha-deb11/).
+- **[Practical AI Toolkit](https://github.com/snigdhadeb11/practical-ai-toolkit)** · Two local text tools, including a coach that turns QA notes into structured bug reports and flags missing details.
+- **[AI Support Evaluation Lab](https://github.com/snigdhadeb11/ai-support-evaluation-lab)** · A Python baseline for evaluating the accuracy and coverage of support-ticket routing on synthetic examples.
