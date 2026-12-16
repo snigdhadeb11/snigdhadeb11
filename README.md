@@ -10,6 +10,7 @@ I build web applications with React, TypeScript, and Node.js. I'm interested in 
 
 | Project | What to explore |
 | --- | --- |
+| **[AI Support Evaluation Lab](https://github.com/snigdhadeb11/ai-support-evaluation-lab)** | A presales proof of concept with a Python baseline, synthetic tickets, and a five-minute demo for evaluating support routing. |
 | **[ShopHub](https://github.com/snigdhadeb11/ShopHub-website)** | An e-commerce interface prototype with shopper and admin workflows. The public repository contains the frontend setup and a walkthrough. |
 | **[Mindful Moments](https://github.com/snigdhadeb11/MindfulMoments-Mental-Health-Mood-Tracker)** | A browser-based mood journal built with HTML, CSS, and JavaScript. The interface supports daily check-ins, personal notes, and mood history. |
 | **[Emoji Tetris](https://github.com/snigdhadeb11/Emoji-Tetris-Game)** | A JavaScript browser game that explores keyboard interaction, game state, and visual feedback using emoji blocks. |
