@@ -1,22 +1,18 @@
-<p align="center"><img src="./profile-banner.svg" width="100%" alt="Snigdha Deb"></p>
+# Hi, I’m Snigdha Deb
 
-<h1 align="center">Snigdha Deb · Security Operations Portfolio</h1>
+**Software Engineer · Technology, Business & Innovation**
 
-<p align="center"><strong>Entry-level SOC analyst candidate · Former Software Development Engineer at American Chase · VIT Bhopal</strong></p>
+I’m a computer science graduate from VIT Bhopal and a former Software Development Engineer at American Chase. I’m curious about how great products are built, how businesses grow, and how new technology changes the way people work.
 
-<p align="center"><a href="https://snigdhadeb11.github.io/windows-soc-detection-lab/">Open the Windows detection dashboard</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/snigdha-deb11/">LinkedIn</a></p>
+This is where I share things I’m building and learning, from small web tools and AI experiments to hands-on security labs.
 
-I’m a computer science graduate bringing a software engineering background to security operations. My projects explore how analysts review Windows events, validate alerts, and document decisions when the evidence is incomplete. The labs use synthetic data and include steps to reproduce the results.
+## A few things I’ve built
 
-## Security projects
-
-| Project | What to look at |
+| Project | What it explores |
 | --- | --- |
-| **[Windows SOC Detection Lab](https://github.com/snigdhadeb11/windows-soc-detection-lab)** | Compare benign and mixed Windows event activity. Review three MITRE ATT&CK–mapped rules, then run six checks covering alert thresholds and common exclusions. [Live dashboard](https://snigdhadeb11.github.io/windows-soc-detection-lab/) |
-| **[Email Authentication Triage Lab](https://github.com/snigdhadeb11/email-auth-triage-lab)** | Review synthetic SPF, DKIM, and DMARC verdicts. Decide when to investigate possible spoofing and when to request trusted gateway evidence. [Live lab](https://snigdhadeb11.github.io/email-auth-triage-lab/) |
-| **[Sign-in Triage Lab](https://github.com/snigdhadeb11/signin-triage-lab)** | Compare suspicious sign-ins, normal password resets, and incomplete evidence. Choose whether to escalate, investigate, or close each alert. [Live lab](https://snigdhadeb11.github.io/signin-triage-lab/) |
+| [Practical AI Toolkit](https://github.com/snigdhadeb11/practical-ai-toolkit) | Two browser tools for turning QA notes into bug reports and finding résumé evidence for job requirements. |
+| [AI Support Evaluation Lab](https://github.com/snigdhadeb11/ai-support-evaluation-lab) | A Python experiment in measuring support-ticket routing accuracy and knowing when to hand off to a person. |
+| [Windows Detection Lab](https://github.com/snigdhadeb11/windows-soc-detection-lab) | An interactive dashboard for exploring Windows events and testing detection rules on synthetic data. |
+| [Email Authentication Triage Lab](https://github.com/snigdhadeb11/email-auth-triage-lab) | An exercise in interpreting email authentication results and deciding what needs a closer look. |
 
-## Software and AI projects
-
-- **[Practical AI Toolkit](https://github.com/snigdhadeb11/practical-ai-toolkit)** · Two local text tools, including a coach that turns QA notes into structured bug reports and flags missing details.
-- **[AI Support Evaluation Lab](https://github.com/snigdhadeb11/ai-support-evaluation-lab)** · A Python baseline for evaluating the accuracy and coverage of support-ticket routing on synthetic examples.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/snigdha-deb11/)
