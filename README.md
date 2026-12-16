@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Snigdha Deb, Software Development Engineer" width="100%">
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/snigdha-deb11/">LinkedIn</a>
   ·
   <a href="https://github.com/snigdhadeb11?tab=repositories">Browse repositories</a>
